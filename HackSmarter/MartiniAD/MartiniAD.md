@@ -405,7 +405,10 @@ BloodHound revealed another account:
 
 The account was a member of the `Domain Admins` group.
 
+![BloodHound Findings](./bloodhound%20ss.png)
+
 It also showed that both `ATHENA_SVC` and `athena.t0` had PowerShell Remoting access to the domain controller.
+
 
 ### Important distinction
 
