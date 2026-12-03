@@ -17,6 +17,7 @@ Topics covered:
 - HackTheBox
 - HackTheBox Academy
 - TryHackMe
+- HackSmarter
 - Personal Labs
 
 ## Disclaimer
