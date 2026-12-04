@@ -1,0 +1,6 @@
+
+root: ./Gitbook/
+
+structure:
+  readme: ./index.md
+  summary: ./Summary.md
