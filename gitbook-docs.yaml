@@ -1,11 +1,14 @@
+
 $schema: https://api.gitbook.com/gitbook-docs.yaml
+
 site:
   title: vjonline Docs
   structure:
     - type: space
-      key: space-1
-      title: Documentation
-      path: documentation
+      key: cybersecurity-writeups
+      title: Cybersecurity Writeups
+      path: cybersecurity-writeups
       default: true
       content:
-        directory: ./documentation/Gitbook
+        directory: ./Gitbook
+        language: en
