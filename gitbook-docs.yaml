@@ -1,8 +1,6 @@
-
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-
 site:
-  title: vjonline Docs
+  title: VJ Security Notes
   structure:
     - type: space
       key: cybersecurity-writeups
