@@ -1,4 +1,4 @@
-# HackSmarter AD Lab
+# Arasaka Lab
 
 ## Initial Enumeration
 
